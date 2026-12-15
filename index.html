@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#130d1b">
+  <title>Un detalle para ti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <p class="eyebrow">HECHO CON CARIÑO</p>
+      <h1>Hay algo que<br><span>quiero decirte</span></h1>
+      <p class="intro">Preparé este pequeño lugar pensando en ti.</p>
+      <button class="primary" id="openGift">Abrir mi sorpresa <span>♡</span></button>
+      <div class="scroll-note">DESLIZA DESPACIO <span>↓</span></div>
+    </section>
+
+    <section class="letter-section reveal" id="carta">
+      <div class="section-kicker">UNAS PALABRAS PARA TI</div>
+      <h2>Una carta <em>especial</em></h2>
+      <button class="letter-card" id="letterButton" aria-expanded="false">
+        <span class="letter-seal">♡</span>
+        <span class="letter-label">Toca para abrir la carta</span>
+        <span class="letter-hint">Con cariño, para ti</span>
+      </button>
+      <article class="letter-content" id="letterContent" hidden>
+        <p class="handwritten">Para ti,</p>
+        <p>Quería regalarte algo diferente, un pequeño detalle que puedas abrir cuando quieras y que te recuerde lo importante que eres para mí.</p>
+        <p>Gracias por los momentos que compartimos, por las sonrisas y por cada recuerdo bonito. No necesito una fecha especial para recordarte cuánto te aprecio.</p>
+        <p>Ojalá esta sorpresa te saque una sonrisa. La hice pensando en ti.</p>
+        <p class="signature">Con mucho cariño <span>♡</span></p>
+      </article>
+    </section>
+
+    <section class="memories reveal" id="recuerdos">
+      <div class="section-kicker">NUESTROS RECUERDOS</div>
+      <h2>Un momento <em>para guardar</em></h2>
+      <p class="section-description">Un espacio para esa foto que significa mucho.</p>
+      <figure class="photo-frame">
+        <img src="assets/foto.jpg" alt="Nuestra fotografía" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder"><span>♡</span><strong>Tu fotografía aquí</strong><small>Reemplaza assets/foto.jpg por vuestra foto</small></div>
+        <figcaption>Un recuerdo que siempre merece un lugar especial.</figcaption>
+      </figure>
+    </section>
+
+    <section class="video-section reveal" id="video">
+      <div class="section-kicker">UN RECUERDO EN MOVIMIENTO</div>
+      <h2>Vuelve a <em>vivirlo</em></h2>
+      <p class="section-description">También puedes guardar aquí un vídeo especial.</p>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="assets/portada.jpg">
+          <source src="assets/video.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este vídeo.
+        </video>
+        <p class="video-help">Reemplaza <strong>assets/video.mp4</strong> por tu vídeo.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-heart">♡</div>
+      <p>Este detalle es para ti.</p>
+      <small>HECHO CON CARIÑO</small>
+    </footer>
+  </main>
+
+  <div class="modal" id="giftModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" id="closeGift" aria-label="Cerrar">×</button>
+      <div class="gift-icon">🎁</div>
+      <p class="section-kicker">UNA PEQUEÑA SORPRESA</p>
+      <h2>Todo esto es <em>para ti</em></h2>
+      <p>Porque hay personas que hacen especiales hasta los días más normales.</p>
+      <button class="primary" id="goLetter">Leer mi carta ♡</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
